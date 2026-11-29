@@ -29,16 +29,16 @@
 | 46   |        |       |          | Re-exam week - No lectures                                                    |          |
 | 47   | 16 Nov | CN    | David    | Avoiding Deadlock                                                             | BOH 12.5-12.7 (Optional read - BOH 8.5-8.7) |
 |      | 18 Nov | Arc   | Finn     | C to Assembler - A minimal RISC-V setup                                       | review material for lectures 4/9 + 9/9, slides will be available after lecture |
-|      |        |       |          | Hand-in A3 (Network)                                                          |          |
+|      |        |       |          | Hand-in A2 (Network)                                                          |          |
 | 48   | 23 Nov | Arc   | Finn     | RISC-V machine language                                                       | as above. Also get some familiarity/overview of ch 1,2 and 13 of [RISCV](https://github.com/riscv/riscv-isa-manual/releases/download/20240411/unpriv-isa-asciidoc.pdf) |
 |      | 25 Nov | Arc   | Finn     | The simple machine                                                            | COD 4.1 - 4.4 |
-| 49   | 30 Nov | Arc   | Finn     | Digital logic                                                                 | COD A.1 - A.3, A.5, A7 - A.9, [NandGame](https://nandgame.com/) |
+| 49   | 30 Nov | Arc   | Finn     | Presentation of A3. Digital logic                                             | COD A.1 - A.3, A.5, A7 - A.9, [NandGame](https://nandgame.com/) |
 |      | 02 Dec | Arc   | Finn     | Intro til Mikroarchitektur: Pipelining and ydeevne                            | COD 4.6 - 4.9 + [note](https://github.com/diku-compSys/compSys-e2025/blob/main/resources/Afviklingsplot/plot.md), afsnit: intro,lange pipelines,superskalare |
 | 50   | 07 Dec | Arc   | Finn     | Avanceret Mikroarchitektur I                                                  | COD 4.11 + [note](https://github.com/diku-compSys/compSys-e2025/blob/main/resources/Afviklingsplot/plot.md), afsnit om out-of-order |
-|      | 09 Dec | Arc   | Finn     | Avanceret Mikroarchitektur II + Vector processing. Opsa2mling.                | [note](https://github.com/diku-compSys/compSys-e2025/blob/main/resources/Afviklingsplot/plot.md), afsnit om out-of-order |
+|      | 09 Dec | Arc   | Finn     | Avanceret Mikroarchitektur II + Vector processing. Opsamling.                 | [note](https://github.com/diku-compSys/compSys-e2025/blob/main/resources/Afviklingsplot/plot.md), afsnit om out-of-order |
 | 51   | 14 Dec | Other | Michael  | Christmas lecture.                                                            | None |
 |      | 16 Dec |       |          | Lecture cancelled                                                             |  |
-|      |        |       |          | Hand-in A4 (Architecture)                                                     |         |
+|      |        |       |          | Hand-in A3 (Architecture)                                                     |         |
 | 52   |        |       |          | Christmas vacation - No lectures                                              |         |
 | 53   |        |       |          | Christmas vacation - No lectures                                              |         |
 | 1    | 04 Jan | CN    | Michael  | Network layer, data plane                                                     | KR 4.1 - 4.2.4, 4.3 (Optional read - [Design Philosophy of DARPA Internet Protocols](http://www.cs.princeton.edu/courses/archive/spr14/cos461/papers/clark88.pdf)) |
