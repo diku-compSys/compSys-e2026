@@ -1,0 +1,60 @@
+This file will describe where you can go and to which TA for your A0 
+discussions.
+
+Exercise and cafes will continue as normal at the same time as these.
+
+
+TA      | Discussion Time       | Room              | Group Members
+------------------------------------------------------------------------------
+Tobias  | 15.15 Dec 2nd         | NBB 1.1.E.015     | bdn167 cqx237 rhz500                                
+        | 15.30 Dec 2nd         | NBB 1.1.E.015     | bzg517 grw341 scz271
+        | *13.20 Dec 7th        | NBB 1.01.B.080    | bzt192 chd953 xms437
+        | *13.40 Dec 7th        | NBB 1.01.B.080    | clf208 kpm215 txc928
+        | *14.00 Dec 7th        | NBB 1.01.B.080    | cls199 nxp109 tsx936
+        | 15.15 Dec 9th         | NBB 1.1.E.015     | crt805 spf716 wpl433
+        | 15.30 Dec 9th         | NBB 1.1.E.015     | czd850 sgf635
+        | 15.45 Dec 9th         | NBB 1.1.E.015     | djx622 gln204 kjt322
+        | 16.00 Dec 9th         | NBB 1.1.E.015     | frj103 jrx448 ngz387
+        | 16.15 Dec 9th         | NBB 1.1.E.015     | hqv285 wpf719
+        | 16.30 Dec 9th         | NBB 1.1.E.015     | mlx364 vnc969 vzk703
+        
+------------------------------------------------------------------------------
+Lasse   | 13.15 Dec 7th         | NBB 1.3.B.015     | bdh732 nhv170 qlm600
+        | 13.30 Dec 7th         | NBB 1.3.B.015     | bns709 xrv455 zmp766
+        | 13.45 Dec 7th         | NBB 1.3.B.015     | cdf313 psg525 rkw241
+        | 14.00 Dec 7th         | NBB 1.3.B.015     | ctz947 gvn107 lqx709
+        | 14.15 Dec 7th         | NBB 1.3.B.015     | fct223 khv617 wzm543
+        | 14.30 Dec 7th         | NBB 1.3.B.015     | fnm300 xbp598 zbs308
+        | 15.15 Dec 9th         | NBB 2.1.I.156     | fwl146 mst470
+        | 15.30 Dec 9th         | NBB 2.1.I.156     | gcs767 kfw520
+        | 15.45 Dec 9th         | NBB 2.1.I.156     | jbd266 psw960 zln347
+        | 16.00 Dec 9th         | NBB 2.1.I.156     | jzr431 wgj938 wkr857
+        | 16.15 Dec 9th         | NBB 2.1.I.156     | wvm260 zfh939
+
+------------------------------------------------------------------------------
+Sofus   | 13.15 Dec 7th         | NBB 2.3.I.164     | clp606 mfs442 vsf461
+        | 13.30 Dec 7th         | NBB 2.3.I.164     | dmg749 rbv382 zkr901
+        | 13.45 Dec 7th         | NBB 2.3.I.164     | dnj673 drh452 pfb924
+        | 14.00 Dec 7th         | NBB 2.3.I.164     | gpv822 kzt879
+        | 14.15 Dec 7th         | NBB 2.3.I.164     | hdn188 hrk999 tzm978
+        | 14.30 Dec 7th         | NBB 2.3.I.164     | lrx172
+        | 10.20 Dec 9th         | DIKU 1-0-10       | mnc269 svw774 zsl448
+        | 10.40 Dec 9th         | DIKU 1-0-10       | nlb500 vpl121
+        | 11.00 Dec 9th         | DIKU 1-0-10       | qcx267 tjb859
+        | 15.20 Dec 9th         | NBB 1.01.B.080    | rcp453 rwx713
+        | 15.40 Dec 9th         | NBB 1.01.B.080    | rhk510 zlr279 zvl347  
+        | 16.00 Dec 9th         | NBB 1.01.B.080    | xlc559
+
+------------------------------------------------------------------------------
+Markus  | 13.20 Dec 7th         | NBB 1.01.F.70     | bcx379 bxk758 fpn557
+        | 13.40 Dec 7th         | NBB 1.01.F.70     | bcx493 xlr111 xwb999
+        | 14.00 Dec 7th         | NBB 1.01.F.70     | bhp834 crf597 rmw693
+        | 14.20 Dec 7th         | NBB 1.01.F.70     | cvf356 ftz874 pdj785
+        | 10.20 Dec 9th         | DIKU 1-0-18       | dbl451 lnp644 pbk422
+        | 10.40 Dec 9th         | DIKU 1-0-18       | lpz115 nwt454
+        | 11.00 Dec 9th         | DIKU 1-0-18       | nps916 rwn458
+        | 11.20 Dec 9th         | DIKU 1-0-18       | rvw283
+        | 15.20 Dec 9th         | NBB 1.01.F.70     | tnj353 xqf608
+        | 15.40 Dec 9th         | NBB 1.01.F.70     | trc641
+        | 16.00 Dec 9th         | NBB 1.01.F.70     | wcj897
+        | 16.20 Dec 9th         | NBB 1.01.F.70     | zpw148

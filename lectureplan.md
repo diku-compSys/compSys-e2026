@@ -41,9 +41,9 @@
 |      |        |       |          | Hand-in A4 (Architecture)                                                     |         |
 | 52   |        |       |          | Christmas vacation - No lectures                                              |         |
 | 53   |        |       |          | Christmas vacation - No lectures                                              |         |
-| 1    | 04 Jan | CN    | Michael  | Network layer, data plane                                                     | KR 4.1 - 4.2.4, 4.3 (Optional read - [Design Philosophy of DARPA Internet Protocols](http://www.cs.princeton.edu/courses/archive/spr14/cos461/papers/clark88.pdf)) |
-|      | 06 Jan | CN    | Michael  | Network layer, control plane                                                  | KR 5.1 - 5.3, KR 6.1 - 6.4.3, KR 8.5 - 8.6 |
-| 2    | 11 Jan | CN    | Michael  | Security Across the Network                                                   | KR 8.1 - 8.7  |
+| 1    | 04 Jan | CN    | David    | Network layer, data plane                                                     | KR 4.1 - 4.2.4, 4.3 (Optional read - [Design Philosophy of DARPA Internet Protocols](http://www.cs.princeton.edu/courses/archive/spr14/cos461/papers/clark88.pdf)) |
+|      | 06 Jan | CN    | David    | Network layer, control plane                                                  | KR 5.1 - 5.3, KR 6.1 - 6.4.3, KR 8.5 - 8.6 |
+| 2    | 11 Jan | CN    | David    | Security Across the Network                                                   | KR 8.1 - 8.7  |
 |      | 13 Jan | Recap | TAs      | Architecture recap                                                            |         |
 |      |        | Recap | TAs      | Operation System recap                                                        |         |
 |      |        | Recap | TAs      | Computer Networks recap  			                                           |         |
