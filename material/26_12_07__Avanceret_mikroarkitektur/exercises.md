@@ -4,8 +4,8 @@
 
 Opg 1:
 
-Nedenstående RISCV kode afvikles på en 9-trins "realistisk pipeline" som defineret i slides 22 - 23
-fra onsdag 3/12.
+Nedenstående RISCV kode afvikles på en 9-trins "realistisk pipeline" som defineret i slides 22 - 24
+fra onsdag 2/12.
 
 
 ~~~
