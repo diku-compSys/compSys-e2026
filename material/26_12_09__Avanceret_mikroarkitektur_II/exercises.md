@@ -1,23 +1,6 @@
 # Øvelser til 9. december
 
-## Optakt til dagens forelæsning
-
-Betragt slide 7 "flow af fysiske register numre" fra forelæsningen mandag 7/12.
-
-Ved registeromdøbning omskrives instruktionen så logiske register numre (dem programmøren
-ser) erstattes med fysiske registernumre. Det fysiske register nummer for destinationsregisteret
-fås fra frilisten, de fysiske registernumre for kilderegistrene fås fra omdøbningstabellen.
-
-Overvej om der senere i forløbet stadig er brug for det logiske register nummer for destination
-eller kilderegistre? hvis ja, til hvad?
-
-Når en instruktion fuldføres frigives et fysisk register nummer tilbage til frilisten.
-Overvej/diskuter (SVÆRT) hvilket fysisk register nummer det kan være? Hvor kommer det fra?
-
-
-
-Nedenstående opgaver tager udgangspunkt i dataflow maskinen præsenteret mandag 8/12.
-
+Eventuelle øvelser fra tidligere uger.
 
 ## Opgave 1
 
@@ -27,6 +10,7 @@ Opstil en risc-v kodesekvens:
  * hvor store data (formodentlig) endnu ikke er tilgængelig i store-køen på det tidspunkt, hvor load instruktionen skal bruge det
 
 diskuter/opstil/giv en mere præcis definition af disse krav.
+
 hint: hvilken information skal være tilstede i hvilket pipeline trin, for at
 en load kan "se" en store? Og hvilken information skal være tilstede i hvilket
 pipeline trin, for store-data kan "forwardes" til en load.
@@ -52,7 +36,7 @@ Se hint i opgave 1.
 ### Spg 2
 
 Opstil et afviklingsplot som illustrerer ovenstående på den out-of-order maskine der blev præsenteret
-mandag 7/12. Diskuter evt hvornår load instruktionen tidligst kan gennemføre et writeback.
+mandag 7/12 og 9/12. Diskuter evt hvornår load instruktionen tidligst kan gennemføre et writeback.
 
 
 
