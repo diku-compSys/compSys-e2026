@@ -38,9 +38,9 @@ Sofus   | 13.15 Dec 7th         | NBB 2.3.I.164     | clp606 mfs442 vsf461
         | 14.00 Dec 7th         | NBB 2.3.I.164     | gpv822 kzt879
         | 14.15 Dec 7th         | NBB 2.3.I.164     | hdn188 hrk999 tzm978
         | 14.30 Dec 7th         | NBB 2.3.I.164     | lrx172
-        | 10.20 Dec 9th         | DIKU 1-0-10       | mnc269 svw774 zsl448
-        | 10.40 Dec 9th         | DIKU 1-0-10       | nlb500 vpl121
-        | 11.00 Dec 9th         | DIKU 1-0-10       | qcx267 tjb859
+        | 10.20 Dec 9th         | NBB 1.1.E.015     | mnc269 svw774 zsl448
+        | 10.40 Dec 9th         | NBB 1.1.E.015     | nlb500 vpl121
+        | 11.00 Dec 9th         | NBB 1.1.E.015     | qcx267 tjb859
         | 15.20 Dec 9th         | NBB 1.01.B.080    | rcp453 rwx713
         | 15.40 Dec 9th         | NBB 1.01.B.080    | rhk510 zlr279 zvl347  
         | 16.00 Dec 9th         | NBB 1.01.B.080    | xlc559
@@ -50,10 +50,10 @@ Markus  | 13.20 Dec 7th         | NBB 1.01.F.70     | bcx379 bxk758 fpn557
         | 13.40 Dec 7th         | NBB 1.01.F.70     | bcx493 xlr111 xwb999
         | 14.00 Dec 7th         | NBB 1.01.F.70     | bhp834 crf597 rmw693
         | 14.20 Dec 7th         | NBB 1.01.F.70     | cvf356 ftz874 pdj785
-        | 10.20 Dec 9th         | DIKU 1-0-18       | dbl451 lnp644 pbk422
-        | 10.40 Dec 9th         | DIKU 1-0-18       | lpz115 nwt454
-        | 11.00 Dec 9th         | DIKU 1-0-18       | nps916 rwn458
-        | 11.20 Dec 9th         | DIKU 1-0-18       | rvw283
+        | 10.20 Dec 9th         | NBB 1.01.B.080    | dbl451 lnp644 pbk422
+        | 10.40 Dec 9th         | NBB 1.01.B.080    | lpz115 nwt454
+        | 11.00 Dec 9th         | NBB 1.01.B.080    | nps916 rwn458
+        | 11.20 Dec 9th         | NBB 1.01.B.080    | rvw283
         | 15.20 Dec 9th         | NBB 1.01.F.70     | tnj353 xqf608
         | 15.40 Dec 9th         | NBB 1.01.F.70     | trc641
         | 16.00 Dec 9th         | NBB 1.01.F.70     | wcj897
